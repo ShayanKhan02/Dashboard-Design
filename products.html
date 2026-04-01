@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Analytics - Products</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .product-card { transition: 0.3s; border: 1px solid rgba(255,255,255,0.05); }
+        .product-card:hover { transform: translateY(-5px); border-color: rgba(74,222,128,0.3); }
+        .product-icon { width: 50px; height: 50px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; }
+        
+        /* Custom Switch */
+        .form-check-input:checked { background-color: var(--green); border-color: var(--green); box-shadow: 0 0 10px rgba(74,222,128,0.5); }
+        .form-check-input { background-color: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2); width: 2.5em; height: 1.25em; cursor: pointer;}
+        .form-switch .form-check-input { background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%28255, 255, 255, 0.5%29'/%3e%3c/svg%3e"); }
+        .form-switch .form-check-input:focus { background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e"); }
+        .form-switch .form-check-input:checked { background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e"); }
+    </style>
+</head>
+<body>
+
+<div class="d-flex wrapper" style="min-height: 100vh;">
+    <!-- Sidebar -->
+    <aside class="sidebar d-flex flex-column align-items-center py-4">
+        <!-- Logo -->
+        <a href="index.html" class="logo-container mb-4 text-decoration-none">
+            <div class="logo-icon bg-white text-dark fw-bold rounded-circle d-flex align-items-center justify-content-center" style="width: 48px; height: 48px; font-size: 1.2rem;">
+                INI
+            </div>
+        </a>
+        <nav class="nav flex-column gap-3 w-100 align-items-center">
+            <a href="index.html" class="nav-btn"><i class="bi bi-heart"></i></a>
+            <a href="calendar.html" class="nav-btn"><i class="bi bi-calendar4-week"></i></a>
+            <a href="products.html" class="nav-btn active"><i class="bi bi-gem"></i></a>
+            <a href="settings.html" class="nav-btn"><i class="bi bi-gear"></i></a>
+        </nav>
+        <div class="mt-auto">
+            <button class="fab-btn"><i class="bi bi-plus-lg"></i></button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content flex-grow-1 p-4 px-lg-5">
+        <!-- Top Navigation -->
+        <header class="top-nav d-flex justify-content-between align-items-center mb-5 flex-wrap gap-4">
+            <div class="d-flex gap-3 align-items-center flex-wrap">
+                <a href="index.html" class="btn nav-header-btn rounded-pill px-4 py-2 d-flex align-items-center gap-2 text-decoration-none">
+                    <i class="bi bi-box-seam"></i> Check Box
+                </a>
+                <a href="monitoring.html" class="btn nav-header-btn rounded-pill px-4 py-2 d-flex align-items-center gap-2 text-decoration-none">
+                    <i class="bi bi-activity"></i> Monitoring
+                </a>
+                <a href="support.html" class="btn nav-header-btn rounded-pill px-4 py-2 d-flex align-items-center gap-2 text-decoration-none">
+                    <i class="bi bi-chat-square-dots"></i> Support
+                </a>
+                <button class="btn btn-icon rounded-circle d-flex align-items-center justify-content-center">
+                    <i class="bi bi-search"></i>
+                </button>
+            </div>
+            
+            <div class="user-profile d-flex gap-3 align-items-center">
+                <div class="text-end d-none d-sm-block">
+                    <div class="fw-bold text-white mb-0 lh-1">Bogdan Nikitin</div>
+                    <div class="text-muted small">@Nixtio</div>
+                </div>
+                <div class="position-relative">
+                    <img src="https://ui-avatars.com/api/?name=Bogdan+Nikitin&background=random" class="rounded-circle avatar" alt="User">
+                </div>
+            </div>
+        </header>
+
+        <!-- Page Title & Filters -->
+        <div class="d-flex justify-content-between align-items-end mb-4 flex-wrap gap-3">
+            <h1 class="page-title text-white fw-bold m-0 text-uppercase tracking-wider">Product Catalog</h1>
+            <div class="filters d-flex gap-2 flex-wrap">
+                <button class="btn filter-btn rounded-pill px-3 py-1">Category: SaaS <i class="bi bi-chevron-down ms-1 small"></i></button>
+                <button class="btn filter-btn rounded-pill px-3 py-1">Status: Active <i class="bi bi-chevron-down ms-1 small"></i></button>
+                <div class="input-group ms-2" style="width: 250px;">
+                    <span class="input-group-text bg-transparent border-secondary text-muted rounded-start-pill"><i class="bi bi-search"></i></span>
+                    <input type="text" class="form-control bg-transparent border-secondary text-white shadow-none rounded-end-pill" placeholder="Search products...">
+                </div>
+            </div>
+        </div>
+
+        <!-- Top Stats Row -->
+        <div class="row g-4 mb-4">
+            <div class="col-md-3">
+                <div class="stat-card px-4 py-3 rounded-4 glassmorphism d-flex flex-column h-100">
+                    <div class="text-muted small text-uppercase fw-bold mb-2">Total Products</div>
+                    <div class="fs-2 fw-bold text-white lh-1">124</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-card px-4 py-3 rounded-4 glassmorphism d-flex flex-column h-100">
+                    <div class="text-muted small text-uppercase fw-bold mb-2">Active Plans</div>
+                    <div class="fs-2 fw-bold text-success lh-1">98</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-card px-4 py-3 rounded-4 glassmorphism d-flex flex-column h-100">
+                    <div class="text-muted small text-uppercase fw-bold mb-2">Low Stock/Capacity</div>
+                    <div class="fs-2 fw-bold text-warning lh-1">12</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-card px-4 py-3 rounded-4 glassmorphism d-flex flex-column h-100">
+                    <div class="text-muted small text-uppercase fw-bold mb-2">Total Revenue (MRR)</div>
+                    <div class="fs-2 fw-bold text-white lh-1">$45.2k</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="row g-4">
+            
+            <!-- Product 1 -->
+            <div class="col-xl-3 col-lg-4 col-md-6">
+                <div class="stat-card product-card p-4 rounded-4 glassmorphism">
+                    <div class="d-flex justify-content-between mb-4">
+                        <div class="product-icon bg-success bg-opacity-10 text-success glow-green">
+                            <i class="bi bi-cloud-check"></i>
+                        </div>
+                        <div class="dropdown">
+                            <button class="btn btn-link text-muted p-0" data-bs-toggle="dropdown"><i class="bi bi-three-dots-vertical"></i></button>
+                            <ul class="dropdown-menu dropdown-menu-dark bg-card border-secondary">
+                                <li><a class="dropdown-item" href="#">Edit</a></li>
+                                <li><a class="dropdown-item" href="#">View Analytics</a></li>
+                                <li><hr class="dropdown-divider border-secondary"></li>
+                                <li><a class="dropdown-item text-danger" href="#">Delete</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <h5 class="text-white fw-bold mb-1 fs-5">Cloud Storage Basic</h5>
+                    <div class="text-muted small mb-3">50GB Storage & 5 Users</div>
+                    
+                    <div class="d-flex justify-content-between align-items-center border-top border-secondary pt-3 mt-4" style="border-color: rgba(255,255,255,0.1) !important;">
+                        <div class="fw-bold text-white fs-5">$19<span class="text-muted fw-normal fs-6">/mo</span></div>
+                        <div class="form-check form-switch m-0 pb-1">
+                            <input class="form-check-input shadow-none" type="checkbox" role="switch" checked>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-xl-3 col-lg-4 col-md-6">
+                <div class="stat-card product-card p-4 rounded-4 glassmorphism">
+                    <div class="d-flex justify-content-between mb-4">
+                        <div class="product-icon bg-warning bg-opacity-10 text-warning glow-orange">
+                            <i class="bi bi-star"></i>
+                        </div>
+                        <div class="dropdown">
+                            <button class="btn btn-link text-muted p-0" data-bs-toggle="dropdown"><i class="bi bi-three-dots-vertical"></i></button>
+                        </div>
+                    </div>
+                    
+                    <h5 class="text-white fw-bold mb-1 fs-5">Premium Suite Pro</h5>
+                    <div class="text-muted small mb-3">Unlimited Storage & 25 Users</div>
+                    
+                    <div class="d-flex justify-content-between align-items-center border-top border-secondary pt-3 mt-4" style="border-color: rgba(255,255,255,0.1) !important;">
+                        <div class="fw-bold text-white fs-5">$99<span class="text-muted fw-normal fs-6">/mo</span></div>
+                        <div class="form-check form-switch m-0 pb-1">
+                            <input class="form-check-input shadow-none" type="checkbox" role="switch" checked>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-xl-3 col-lg-4 col-md-6">
+                <div class="stat-card product-card p-4 rounded-4 glassmorphism" style="opacity: 0.7;">
+                    <div class="d-flex justify-content-between mb-4">
+                        <div class="product-icon bg-white bg-opacity-10 text-white border border-secondary">
+                            <i class="bi bi-envelope-paper"></i>
+                        </div>
+                        <div class="dropdown">
+                            <button class="btn btn-link text-muted p-0" data-bs-toggle="dropdown"><i class="bi bi-three-dots-vertical"></i></button>
+                        </div>
+                    </div>
+                    
+                    <h5 class="text-white fw-bold mb-1 fs-5">Email Campaign API</h5>
+                    <div class="text-muted small mb-3">100k Emails per month</div>
+                    
+                    <div class="d-flex justify-content-between align-items-center border-top border-secondary pt-3 mt-4" style="border-color: rgba(255,255,255,0.1) !important;">
+                        <div class="fw-bold text-white fs-5">$49<span class="text-muted fw-normal fs-6">/mo</span></div>
+                        <div class="form-check form-switch m-0 pb-1">
+                            <input class="form-check-input shadow-none" type="checkbox" role="switch">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-xl-3 col-lg-4 col-md-6">
+                <div class="stat-card product-card p-4 rounded-4 glassmorphism position-relative">
+                    <span class="position-absolute top-0 start-50 translate-middle badge rounded-pill bg-danger">Low Capacity</span>
+                    <div class="d-flex justify-content-between mb-4 mt-2">
+                        <div class="product-icon bg-success bg-opacity-10 text-success glow-green">
+                            <i class="bi bi-hdd-network"></i>
+                        </div>
+                        <div class="dropdown">
+                            <button class="btn btn-link text-muted p-0" data-bs-toggle="dropdown"><i class="bi bi-three-dots-vertical"></i></button>
+                        </div>
+                    </div>
+                    
+                    <h5 class="text-white fw-bold mb-1 fs-5">Dedicated Server</h5>
+                    <div class="text-muted small mb-3">32 Cores, 128GB RAM</div>
+                    
+                    <div class="d-flex justify-content-between align-items-center border-top border-secondary pt-3 mt-4" style="border-color: rgba(255,255,255,0.1) !important;">
+                        <div class="fw-bold text-white fs-5">$299<span class="text-muted fw-normal fs-6">/mo</span></div>
+                        <div class="form-check form-switch m-0 pb-1">
+                            <input class="form-check-input shadow-none" type="checkbox" role="switch" checked>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add New Product Card -->
+            <div class="col-xl-3 col-lg-4 col-md-6">
+                <div class="stat-card p-4 rounded-4 text-center d-flex flex-column align-items-center justify-content-center h-100" style="background: rgba(255,255,255,0.02); border: 2px dashed rgba(255,255,255,0.1); cursor: pointer; min-height: 220px;">
+                    <div class="product-icon bg-white text-dark rounded-circle mb-3 fs-3" style="width: 60px; height: 60px;">
+                        <i class="bi bi-plus-lg"></i>
+                    </div>
+                    <h5 class="text-muted fw-bold mb-0">Create New Product</h5>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+</div>
+
+<!-- Bootstrap Bundle with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Analytics - Support</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .chat-bubble { max-width: 80%; border-radius: 1rem; padding: 10px 15px; }
+        .chat-left { background: rgba(255,255,255,0.05); border-bottom-left-radius: 0; }
+        .chat-right { background: rgba(74,222,128,0.1); border-bottom-right-radius: 0; border: 1px solid rgba(74,222,128,0.3); }
+        .ticket-item { transition: 0.2s; border-left: 3px solid transparent; cursor: pointer; }
+        .ticket-item:hover, .ticket-item.active { background: rgba(255,255,255,0.05); border-left-color: var(--green); }
+    </style>
+</head>
+<body>
+
+<div class="d-flex wrapper" style="min-height: 100vh;">
+    <!-- Sidebar -->
+    <aside class="sidebar d-flex flex-column align-items-center py-4">
+        <!-- Logo -->
+        <a href="index.html" class="logo-container mb-4 text-decoration-none">
+            <div class="logo-icon bg-white text-dark fw-bold rounded-circle d-flex align-items-center justify-content-center" style="width: 48px; height: 48px; font-size: 1.2rem;">
+                INI
+            </div>
+        </a>
+        <nav class="nav flex-column gap-3 w-100 align-items-center">
+            <a href="index.html" class="nav-btn"><i class="bi bi-heart"></i></a>
+            <a href="calendar.html" class="nav-btn"><i class="bi bi-calendar4-week"></i></a>
+            <a href="products.html" class="nav-btn"><i class="bi bi-gem"></i></a>
+            <a href="settings.html" class="nav-btn"><i class="bi bi-gear"></i></a>
+        </nav>
+        <div class="mt-auto">
+            <button class="fab-btn"><i class="bi bi-plus-lg"></i></button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content flex-grow-1 p-4 px-lg-5">
+        <!-- Top Navigation -->
+        <header class="top-nav d-flex justify-content-between align-items-center mb-5 flex-wrap gap-4">
+            <div class="d-flex gap-3 align-items-center flex-wrap">
+                <a href="index.html" class="btn nav-header-btn rounded-pill px-4 py-2 d-flex align-items-center gap-2 text-decoration-none">
+                    <i class="bi bi-box-seam"></i> Check Box
+                </a>
+                <a href="monitoring.html" class="btn nav-header-btn rounded-pill px-4 py-2 d-flex align-items-center gap-2 text-decoration-none">
+                    <i class="bi bi-activity"></i> Monitoring
+                </a>
+                <a href="support.html" class="btn nav-header-btn active-tab rounded-pill px-4 py-2 d-flex align-items-center gap-2 text-decoration-none">
+                    <i class="bi bi-chat-square-dots"></i> Support
+                </a>
+                <button class="btn btn-icon rounded-circle d-flex align-items-center justify-content-center">
+                    <i class="bi bi-search"></i>
+                </button>
+            </div>
+            
+            <div class="user-profile d-flex gap-3 align-items-center">
+                <div class="text-end d-none d-sm-block">
+                    <div class="fw-bold text-white mb-0 lh-1">Bogdan Nikitin</div>
+                    <div class="text-muted small">@Nixtio</div>
+                </div>
+                <div class="position-relative">
+                    <img src="https://ui-avatars.com/api/?name=Bogdan+Nikitin&background=random" class="rounded-circle avatar" alt="User">
+                </div>
+            </div>
+        </header>
+
+        <!-- Page Title -->
+        <div class="mb-4">
+            <h1 class="page-title text-white fw-bold m-0 text-uppercase tracking-wider">Help Desk & Support</h1>
+        </div>
+
+        <!-- Top Stats Row -->
+        <div class="row g-4 mb-4">
+            <div class="col-md-4">
+                <div class="stat-card px-4 py-3 rounded-4 glassmorphism">
+                    <div class="text-muted small text-uppercase fw-bold mb-1">Open Tickets</div>
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div class="fs-1 fw-bold text-white">42</div>
+                        <div class="bg-success-light text-success px-2 py-1 rounded small fw-bold">+12%</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-card px-4 py-3 rounded-4 glassmorphism">
+                    <div class="text-muted small text-uppercase fw-bold mb-1">Avg Response Time</div>
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div class="fs-1 fw-bold text-white lh-1">1h <span class="fs-5 text-muted">15m</span></div>
+                        <div class="bg-warning text-dark px-2 py-1 rounded small fw-bold glow-orange">-5%</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-card px-4 py-3 rounded-4 glassmorphism">
+                    <div class="text-muted small text-uppercase fw-bold mb-1">Customer Satisfaction</div>
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div class="fs-1 fw-bold text-white">4.8<span class="fs-5 text-muted">/5</span></div>
+                        <div class="text-warning fs-4"><i class="bi bi-star-fill"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4 h-100" style="min-height: 500px;">
+            <!-- Ticket List Sidebar -->
+            <div class="col-xl-4 col-lg-5 d-flex flex-column">
+                <div class="stat-card rounded-4 glassmorphism flex-grow-1 d-flex flex-column overflow-hidden h-100">
+                    <div class="p-4 border-bottom border-secondary d-flex justify-content-between align-items-center" style="border-color: rgba(255,255,255,0.1) !important;">
+                        <h5 class="text-white text-uppercase fs-6 fw-bold m-0 tracking-wide">Recent Inquiries <span class="badge bg-warning rounded-pill ms-2 text-dark">3 New</span></h5>
+                        <button class="btn btn-link text-muted p-0"><i class="bi bi-filter float-end fs-4"></i></button>
+                    </div>
+                    
+                    <div class="ticket-list flex-grow-1 overflow-auto p-2">
+                        <!-- Ticket 1 -->
+                        <div class="ticket-item p-3 rounded-3 mb-2 active">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-success text-white px-2 py-1 lh-1 small glow-green">#4819</span>
+                                <span class="text-muted small" style="font-size:0.75rem;">10 min ago</span>
+                            </div>
+                            <div class="fw-bold text-white mb-1">Payment failure during checkout</div>
+                            <div class="text-muted small text-truncate">User is experiencing issues with Stripe integration when completing...</div>
+                        </div>
+
+                        <!-- Ticket 2 -->
+                        <div class="ticket-item p-3 rounded-3 mb-2">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-warning text-dark px-2 py-1 lh-1 small">#4818</span>
+                                <span class="text-muted small" style="font-size:0.75rem;">1 hour ago</span>
+                            </div>
+                            <div class="fw-bold text-white mb-1">How do I change my avatar?</div>
+                            <div class="text-muted small text-truncate">I uploaded an image but it is not refreshing on the dashboard...</div>
+                        </div>
+
+                        <!-- Ticket 3 -->
+                        <div class="ticket-item p-3 rounded-3 mb-2">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-secondary text-white px-2 py-1 lh-1 small">#4817</span>
+                                <span class="text-muted small" style="font-size:0.75rem;">2 hours ago</span>
+                            </div>
+                            <div class="fw-bold text-white mb-1">Account locked due to 2FA</div>
+                            <div class="text-muted small text-truncate">I lost my phone and cannot retrieve my authenticator code...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chat / Detail View -->
+            <div class="col-xl-8 col-lg-7 d-flex flex-column h-100">
+                <div class="stat-card rounded-4 glassmorphism flex-grow-1 d-flex flex-column position-relative h-100 pb-0">
+                    <!-- Chat Header -->
+                    <div class="p-4 border-bottom border-secondary d-flex justify-content-between align-items-center" style="border-color: rgba(255,255,255,0.1) !important;">
+                        <div class="d-flex align-items-center gap-3">
+                            <img src="https://ui-avatars.com/api/?name=Alex+Johnson&background=random" class="rounded-circle timeline-avatar border border-2 border-white" style="width: 40px; height: 40px;">
+                            <div>
+                                <h5 class="text-white fw-bold m-0 fs-6">Alex Johnson</h5>
+                                <div class="text-success small fw-bold d-flex align-items-center gap-1"><i class="bi bi-circle-fill" style="font-size: 8px;"></i> Online</div>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-outline-success rounded-pill px-3 py-1 btn-sm">Resolve</button>
+                            <button class="btn btn-icon rounded-circle btn-sm p-0 m-0" style="width: 32px; height: 32px;"><i class="bi bi-three-dots-vertical"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Chat Body -->
+                    <div class="p-4 flex-grow-1 overflow-auto d-flex flex-column gap-3" style="min-height: 400px; background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px); background-size: 20px 20px;">
+                        
+                        <!-- System msg -->
+                        <div class="text-center w-100 my-2">
+                            <span class="badge bg-dark border border-secondary text-muted px-3 py-1 fw-normal rounded-pill">Today, 10:42 AM</span>
+                        </div>
+
+                        <!-- User message -->
+                        <div class="d-flex gap-3">
+                            <img src="https://ui-avatars.com/api/?name=Alex+Johnson&background=random" class="rounded-circle timeline-avatar" style="width: 36px; height: 36px;">
+                            <div class="d-flex flex-column gap-1 w-100">
+                                <div class="chat-bubble chat-left text-white small lh-base">
+                                    Hi support team! I'm trying to upgrade my account to the premium tier but my card gets declined during the Stripe 3D secure step. Can you help?
+                                </div>
+                                <span class="text-muted ms-2" style="font-size: 0.7rem;">10:42 AM</span>
+                            </div>
+                        </div>
+
+                        <!-- Agent message -->
+                        <div class="d-flex flex-row-reverse gap-3 mt-3">
+                            <img src="https://ui-avatars.com/api/?name=Bogdan+Nikitin&background=random" class="rounded-circle timeline-avatar border border-success" style="width: 36px; height: 36px;">
+                            <div class="d-flex flex-column gap-1 w-100 align-items-end">
+                                <div class="chat-bubble chat-right text-success-light small lh-base text-end" style="color: #bbf7d0;">
+                                    Hello Alex, sorry to hear you're experiencing issues with the payment gateway. Let me check the logs for your transaction.
+                                </div>
+                                <span class="text-muted me-2" style="font-size: 0.7rem;">10:45 AM</span>
+                            </div>
+                        </div>
+
+                        <!-- Typing Ind -->
+                        <div class="d-flex gap-3 mt-2">
+                            <img src="https://ui-avatars.com/api/?name=Alex+Johnson&background=random" class="rounded-circle timeline-avatar opacity-50" style="width: 36px; height: 36px;">
+                            <div class="d-flex align-items-center">
+                                <div class="chat-bubble chat-left px-3 py-2 d-flex gap-1 align-items-center opacity-75">
+                                    <span class="dot bg-muted opacity-50" style="width: 6px; height: 6px;"></span>
+                                    <span class="dot bg-muted opacity-50" style="width: 6px; height: 6px; animation-delay: 0.2s"></span>
+                                    <span class="dot bg-muted opacity-50" style="width: 6px; height: 6px; animation-delay: 0.4s"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chat Input -->
+                    <div class="p-3 border-top border-secondary mt-auto bg-card rounded-bottom-4" style="border-color: rgba(255,255,255,0.1) !important;">
+                        <div class="input-group">
+                            <button class="btn btn-link text-muted px-3"><i class="bi bi-paperclip fs-5"></i></button>
+                            <input type="text" class="form-control bg-transparent border-0 text-white shadow-none ps-0" placeholder="Type your reply here...">
+                            <button class="btn btn-success px-4 rounded-pill glow-green shadow"><i class="bi bi-send-fill me-2"></i>Send</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<!-- Bootstrap Bundle with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

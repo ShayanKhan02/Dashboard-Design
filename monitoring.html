@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Analytics - Monitoring</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="d-flex wrapper" style="min-height: 100vh;">
+    <!-- Sidebar -->
+    <aside class="sidebar d-flex flex-column align-items-center py-4">
+        <!-- Logo -->
+        <a href="index.html" class="logo-container mb-4 text-decoration-none">
+            <div class="logo-icon bg-white text-dark fw-bold rounded-circle d-flex align-items-center justify-content-center" style="width: 48px; height: 48px; font-size: 1.2rem;">
+                INI
+            </div>
+        </a>
+        <nav class="nav flex-column gap-3 w-100 align-items-center">
+            <a href="index.html" class="nav-btn"><i class="bi bi-heart"></i></a>
+            <a href="calendar.html" class="nav-btn"><i class="bi bi-calendar4-week"></i></a>
+            <a href="products.html" class="nav-btn"><i class="bi bi-gem"></i></a>
+            <a href="settings.html" class="nav-btn"><i class="bi bi-gear"></i></a>
+        </nav>
+        <div class="mt-auto">
+            <button class="fab-btn"><i class="bi bi-plus-lg"></i></button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content flex-grow-1 p-4 px-lg-5">
+        <!-- Top Navigation -->
+        <header class="top-nav d-flex justify-content-between align-items-center mb-5 flex-wrap gap-4">
+            <div class="d-flex gap-3 align-items-center flex-wrap">
+                <a href="index.html" class="btn nav-header-btn rounded-pill px-4 py-2 d-flex align-items-center gap-2 text-decoration-none">
+                    <i class="bi bi-box-seam"></i> Check Box
+                </a>
+                <a href="monitoring.html" class="btn nav-header-btn active-tab rounded-pill px-4 py-2 d-flex align-items-center gap-2 text-decoration-none">
+                    <i class="bi bi-activity"></i> Monitoring
+                </a>
+                <a href="support.html" class="btn nav-header-btn rounded-pill px-4 py-2 d-flex align-items-center gap-2 text-decoration-none">
+                    <i class="bi bi-chat-square-dots"></i> Support
+                </a>
+                <button class="btn btn-icon rounded-circle d-flex align-items-center justify-content-center">
+                    <i class="bi bi-search"></i>
+                </button>
+            </div>
+            
+            <div class="user-profile d-flex gap-3 align-items-center">
+                <div class="text-end d-none d-sm-block">
+                    <div class="fw-bold text-white mb-0 lh-1">Bogdan Nikitin</div>
+                    <div class="text-muted small">@Nixtio</div>
+                </div>
+                <div class="position-relative">
+                    <img src="https://ui-avatars.com/api/?name=Bogdan+Nikitin&background=random" class="rounded-circle avatar" alt="User">
+                    <span class="position-absolute top-0 start-100 translate-middle p-2 bg-success rounded-circle alert-dot border border-2 border-dark" title="All systems operational"></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Page Title & Filters -->
+        <div class="d-flex justify-content-between align-items-end mb-4 flex-wrap gap-3">
+            <h1 class="page-title text-white fw-bold m-0 text-uppercase tracking-wider">System Monitoring</h1>
+            <div class="filters d-flex gap-2 flex-wrap">
+                <button class="btn filter-btn rounded-pill px-3 py-1">Time: Last 24h <i class="bi bi-chevron-down ms-1 small"></i></button>
+                <button class="btn filter-btn rounded-pill px-3 py-1">Region: US-East <i class="bi bi-chevron-down ms-1 small"></i></button>
+                <button class="btn btn-icon rounded-circle ms-2" style="width: 35px; height: 35px;">
+                    <i class="bi bi-arrow-repeat"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Dashboard Grid -->
+        <div class="row g-4 mb-4">
+            <!-- Server Status Cards -->
+            <div class="col-xl-4 col-md-6">
+                <div class="stat-card px-4 py-4 rounded-4 h-100 position-relative glassmorphism d-flex flex-column">
+                    <h5 class="text-white text-uppercase fs-6 fw-bold mb-3 tracking-wide">CPU Load <i class="bi bi-cpu float-end text-success"></i></h5>
+                    <div class="d-flex align-items-center justify-content-center flex-grow-1 my-3">
+                        <div class="position-relative d-flex justify-content-center align-items-center" style="width: 120px; height: 120px; border-radius: 50%; background: conic-gradient(var(--green) 42%, rgba(255,255,255,0.05) 0); box-shadow: 0 0 20px rgba(74,222,128,0.2);">
+                            <div class="bg-card w-75 h-75 position-absolute rounded-circle d-flex align-items-center justify-content-center" style="background-color: var(--bg-card)">
+                                <span class="fs-4 fw-bold text-white">42%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center text-muted small mt-2">Optimal range (< 60%)</div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 col-md-6">
+                <div class="stat-card px-4 py-4 rounded-4 h-100 position-relative glassmorphism d-flex flex-column">
+                    <h5 class="text-white text-uppercase fs-6 fw-bold mb-3 tracking-wide">Memory Usage <i class="bi bi-memory float-end text-warning"></i></h5>
+                    <div class="d-flex align-items-center justify-content-center flex-grow-1 my-3">
+                        <div class="position-relative d-flex justify-content-center align-items-center" style="width: 120px; height: 120px; border-radius: 50%; background: conic-gradient(var(--orange) 78%, rgba(255,255,255,0.05) 0); box-shadow: 0 0 20px rgba(251,146,60,0.2);">
+                            <div class="bg-card w-75 h-75 position-absolute rounded-circle d-flex align-items-center justify-content-center" style="background-color: var(--bg-card)">
+                                <span class="fs-4 fw-bold text-white">78%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center text-muted small mt-2">Warning threshold reached</div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 col-md-12">
+                <div class="stat-card px-4 py-4 rounded-4 h-100 position-relative glassmorphism d-flex flex-column">
+                    <h5 class="text-white text-uppercase fs-6 fw-bold mb-3 tracking-wide">Active Instances <i class="bi bi-hdd-network float-end text-white"></i></h5>
+                    <div class="row text-center mt-3 g-3">
+                        <div class="col-6">
+                            <div class="p-3 border border-secondary rounded-3" style="background: rgba(255,255,255,0.02)">
+                                <div class="fs-2 fw-bold text-success mb-1">12</div>
+                                <div class="small text-muted text-uppercase">Running</div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="p-3 border border-secondary rounded-3" style="background: rgba(255,255,255,0.02)">
+                                <div class="fs-2 fw-bold text-warning mb-1">2</div>
+                                <div class="small text-muted text-uppercase">Scaling</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <div class="d-flex justify-content-between small text-muted mb-1">
+                            <span>Network Traffic (Out)</span>
+                            <span class="text-white fw-bold">1.2 TB</span>
+                        </div>
+                        <div class="progress bg-dark" style="height: 6px;">
+                            <div class="progress-bar bg-success glow-green" style="width: 65%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Server Response Time Chart -->
+            <div class="col-12">
+                <div class="stat-card px-4 py-4 rounded-4 position-relative glassmorphism">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h5 class="text-white text-uppercase fs-6 fw-bold m-0 tracking-wide">API Response Time (ms)</h5>
+                        <div class="d-flex gap-3">
+                            <span class="legend-item text-muted small"><i class="bi bi-circle-fill text-success small me-2"></i>Auth API</span>
+                            <span class="legend-item text-muted small"><i class="bi bi-circle-fill text-warning small me-2"></i>Data API</span>
+                        </div>
+                    </div>
+                    <div class="minichart mb-2 position-relative pt-3 pb-3" style="height: 250px; background-image: linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 100% 40px;">
+                        <svg width="100%" height="100%" viewBox="0 0 1000 200" preserveAspectRatio="none">
+                            <!-- Auth API Line -->
+                            <path d="M0 150 L100 130 L200 140 L300 110 L400 120 L500 90 L600 130 L700 80 L800 100 L900 60 L1000 80" stroke="#4ade80" stroke-width="4" fill="none" class="glow-line-green"/>
+                            <path d="M0 150 L100 130 L200 140 L300 110 L400 120 L500 90 L600 130 L700 80 L800 100 L900 60 L1000 80 L1000 200 L0 200 Z" fill="rgba(74,222,128,0.1)" stroke="none"/>
+                            
+                            <!-- Data API Line -->
+                            <path d="M0 180 L100 190 L200 160 L300 180 L400 140 L500 160 L600 110 L700 150 L800 90 L900 120 L1000 60" stroke="#fb923c" stroke-width="4" fill="none" class="glow-line-orange"/>
+                        </svg>
+                        
+                        <!-- X-axis labels -->
+                        <div class="position-absolute bottom-0 w-100 d-flex justify-content-between text-muted small fw-bold px-2 pt-2" style="transform: translateY(100%);">
+                            <span>00:00</span><span>04:00</span><span>08:00</span><span>12:00</span><span>16:00</span><span>20:00</span><span>Now</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<!-- Bootstrap Bundle with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
